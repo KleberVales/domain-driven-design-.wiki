@@ -1,0 +1,9 @@
+Domain-Driven Design (DDD) is a set of principles for software design, organized and systematized in 2003 by Eric Evans in a book of the same name.
+
+The principles advocated by DDD, as a whole, have a central objective: to allow the development of systems whose design is centered on concepts close to and aligned with a business domain.
+
+The domain of a system consists of the area and business problem it intends to solve. In this article, to explain DDD, we will use a system for managing a library as an example. Therefore, this problem – library management – ​​constitutes the domain of our example system.
+
+DDD argues that developers should have a deep understanding of the domain of the system they are developing. This knowledge should be obtained through frequent conversations and discussions with experts in the domain (or in the business). Therefore, the system design should be guided to meet its domain needs, and not, for example, to conform to a particular programming technology. In short, the design is driven by the domain, not by frameworks, architectures, programming languages, etc. DDD advocates that the separation between domain and technology should be promoted and expressed in the system architecture. To this end, patterns such as Layered Architecture (discussed in Chapter 7), Clean Architecture (covered in another didactic article), or Hexagonal Architecture (also covered in an article) can be used.
+
+Before moving on, it's important to mention that DDD excels when used in systems for complex domains, where business rules are more difficult for developers to immediately understand and implement.
